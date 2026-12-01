@@ -70,14 +70,13 @@ VC_proyecto/
 │               └── NEUTROPHIL/
 ├── .gitignore
 ├── ProyectoVC.ipynb              # Notebook de investigación/análisis inicial del dataset
+├──Reto01_ConversionGrises.ipynb
 ├── Reto02_ajusteContraste.ipynb  # Implementación de algoritmos propios de contraste (miStreching, miSlicing)
 ├── Reto03_Ecualizacion.ipynb     # Ecualización global y adaptativa 
 ├── Reto04_Binarizacion.ipynb     # Binarización manual y automática (Otsu)
 ├── README.md
 └── requirements.txt
 ```
-
-> **Nota de desarrollo:** El **Reto 1 (Conversión a escala de grises)** fue desarrollado en una rama independiente llamada `D_Conversion_gris` por uno de los integrantes del equipo, manteniendo la rama `main` enfocada en los retos 2, 3 y 4.
 
 ---
 
