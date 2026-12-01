@@ -26,7 +26,7 @@ Aplicar técnicas fundamentales de preprocesamiento y manipulación de imágenes
 
 - Implementar funciones propias para conversión a escala de grises y comparar su precisión y tiempo de ejecución con `cv2.cvtColor`.
 - Analizar el contraste de las imágenes mediante histogramas y aplicar al menos dos algoritmos de mejora de contraste (propios y de OpenCV).
-- Evaluar el efecto de la ecualización de histograma global (`cv2.equalizeHist`) y adaptativa (`CLAHE`) en las imágenes del dataset.
+- Evaluar el efecto de la ecualización de histograma global (`cv2.equalizeHist`) y adaptativa en las imágenes del dataset.
 - Comparar la binarización manual (umbral simple) con el método automático de Otsu (`cv2.THRESH_OTSU`).
 - Documentar los resultados visuales y numéricos para cada reto, destacando ventajas y limitaciones.
 
@@ -71,7 +71,7 @@ VC_proyecto/
 ├── .gitignore
 ├── ProyectoVC.ipynb              # Notebook de investigación/análisis inicial del dataset
 ├── Reto02_ajusteContraste.ipynb  # Implementación de algoritmos propios de contraste (miStreching, miSlicing)
-├── Reto03_Ecualizacion.ipynb     # Ecualización global y adaptativa (CLAHE)
+├── Reto03_Ecualizacion.ipynb     # Ecualización global y adaptativa 
 ├── Reto04_Binarizacion.ipynb     # Binarización manual y automática (Otsu)
 ├── README.md
 └── requirements.txt
@@ -136,7 +136,7 @@ pip install -r requirements.txt
 
 - La implementación propia de la conversión a escala de grises demuestra que es posible replicar con alta precisión el comportamiento de `cv2.cvtColor`, con diferencias numéricas mínimas y tiempos de ejecución comparables.
 - Los algoritmos de **streching** y **slicing** permiten un control fino sobre el contraste, siendo útiles para resaltar regiones específicas del histograma en imágenes médicas.
-- La **ecualización de histograma** mejora el contraste global, pero puede amplificar el ruido en imágenes con distribuciones de intensidad muy concentradas; el uso de **CLAHE** mitiga este efecto.
+- La **ecualización de histograma** mejora el contraste global, pero puede amplificar el ruido en imágenes con distribuciones de intensidad muy concentradas
 - La **binarización de Otsu** ofrece un umbral óptimo automático que, en la mayoría de los casos, preserva mejor los contornos celulares que un umbral manual seleccionado de forma empírica.
 - El análisis cuantitativo (error promedio, tiempos de ejecución, métricas de histograma) complementa la evaluación visual y permite conclusiones más robustas.
 
